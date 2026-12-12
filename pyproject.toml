@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-inspire-pack-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-Inspire-Pack with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.23.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-inspire-pack-offline"
+Upstream = "https://github.com/ltdrdata/ComfyUI-Inspire-Pack"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-Inspire-Pack (Offline)"
+Icon = ""
