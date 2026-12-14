@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)　·　[下一页](ports-04.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ApplyLBW //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["Apply LoRA Block Weight"]
-    A["model · MODEL<br/>clip · CLIP<br/>strength_model · FLOAT<br/>strength_clip · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply LoRA Block Weight · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `LoadLBW //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["Load LoRA Block Weight"]
-    A["lbw_model · COMBO"] -->|必填| N
-    N -->|输出| Z["LBW_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load LoRA Block Weight · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,15 +52,7 @@ flowchart LR
 
 工作流标识 `LoraBlockInfo //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["LoRA Block Info"]
-    A["model · MODEL<br/>clip · CLIP<br/>lora_name · COMBO<br/>block_info · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoRA Block Info · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +69,7 @@ flowchart LR
 
 工作流标识 `LoraLoaderBlockWeight //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["LoRA Loader (Block Weight)"]
-    A["model · MODEL<br/>clip · CLIP<br/>category_filter · COMBO<br/>lora_name · COMBO<br/>另有 9 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>clip · CLIP<br/>populated_vector · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoRA Loader (Block Weight) · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,15 +96,7 @@ flowchart LR
 
 工作流标识 `MakeLBW //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["Make LoRA Block Weight"]
-    A["model · MODEL<br/>clip · CLIP<br/>category_filter · COMBO<br/>lora_name · COMBO<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["lbw_model · LBW_MODEL<br/>populated_vector · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make LoRA Block Weight · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +120,7 @@ flowchart LR
 
 工作流标识 `SaveLBW //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["Save LoRA Block Weight"]
-    A["lbw_model · LBW_MODEL<br/>filename_prefix · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Save LoRA Block Weight · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -183,15 +135,7 @@ flowchart LR
 
 工作流标识 `XY Input: Lora Block Weight //Inspire`　·　菜单 `InspirePack/LoraBlockWeight`
 
-```mermaid
-flowchart LR
-    N["XY Input  LoRA Block Weight"]
-    A["category_filter · COMBO<br/>lora_name · COMBO<br/>strength_model · FLOAT<br/>strength_clip · FLOAT<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["X (vectors) · XY<br/>Y (effect_compares) · XY"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![XY Input: LoRA Block Weight · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -218,15 +162,7 @@ flowchart LR
 
 工作流标识 `BindImageListPromptList //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Bind  ImageList  PromptList  (Inspire)"]
-    A["images · IMAGE<br/>zipped_prompts · ZIPPED_PROMPT<br/>default_positive · STRING<br/>default_negative · STRING"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>positive · STRING<br/>negative · STRING<br/>prompt_label · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Bind (ImageList, PromptList) (Inspire) · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +181,7 @@ flowchart LR
 
 工作流标识 `CompositeNoise //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Composite Noise (Inspire)"]
-    A["destination · NOISE_IMAGE<br/>source · NOISE_IMAGE<br/>mode · COMBO<br/>x · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["NOISE_IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Composite Noise (Inspire) · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -270,15 +198,7 @@ flowchart LR
 
 工作流标识 `GlobalSampler //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Global Sampler (Inspire)"]
-    A["sampler_name · COMBO<br/>scheduler · COMBO"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Global Sampler (Inspire) · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

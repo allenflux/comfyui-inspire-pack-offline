@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-04.md)　·　[下一页](ports-06.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `WildcardEncode //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Wildcard Encode (Inspire)"]
-    A["model · MODEL<br/>clip · CLIP<br/>token_normalization · COMBO<br/>weight_interpretation · COMBO<br/>另有 6 项"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>clip · CLIP<br/>conditioning · CONDITIONING<br/>populated_text · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Wildcard Encode (Inspire) · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -54,17 +46,7 @@ flowchart LR
 
 工作流标识 `ZipPrompt //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Zip Prompt (Inspire)"]
-    A["positive · STRING<br/>negative · STRING"] -->|必填| N
-    B["name_opt · STRING"] -->|可选| N
-    N -->|输出| Z["ZIPPED_PROMPT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Zip Prompt (Inspire) · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -79,15 +61,7 @@ flowchart LR
 
 工作流标识 `ApplyRegionalIPAdapters //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Apply Regional IPAdapters (Inspire)"]
-    A["ipadapter_pipe · IPADAPTER_PIPE<br/>regional_ipadapter1 · REGIONAL_IPADAPTER"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Regional IPAdapters (Inspire) · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,15 +75,7 @@ flowchart LR
 
 工作流标识 `ColorMaskToDepthMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Color Mask To Depth Mask (Inspire)"]
-    A["color_mask · IMAGE<br/>spec · STRING<br/>base_value · FLOAT<br/>dilation · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Mask To Depth Mask (Inspire) · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -126,15 +92,7 @@ flowchart LR
 
 工作流标识 `RegionalCFG //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional CFG (Inspire)"]
-    A["model · MODEL<br/>mask · MASK"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional CFG (Inspire) · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,17 +106,7 @@ flowchart LR
 
 工作流标识 `RegionalConditioningColorMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional Conditioning By Color Mask (Inspire)"]
-    A["clip · CLIP<br/>color_mask · IMAGE<br/>mask_color · STRING<br/>strength · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["dilation · INT"] -->|可选| N
-    N -->|输出| Z["CONDITIONING<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional Conditioning By Color Mask (Inspire) · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +126,7 @@ flowchart LR
 
 工作流标识 `RegionalConditioningSimple //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional Conditioning Simple (Inspire)"]
-    A["clip · CLIP<br/>mask · MASK<br/>strength · FLOAT<br/>set_cond_area · COMBO<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional Conditioning Simple (Inspire) · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,17 +143,7 @@ flowchart LR
 
 工作流标识 `RegionalIPAdapterColorMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional IPAdapter By Color Mask (Inspire)"]
-    A["color_mask · IMAGE<br/>mask_color · STRING<br/>image · IMAGE<br/>weight · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["faceid_v2 · BOOLEAN<br/>weight_v2 · FLOAT<br/>combine_embeds · COMBO<br/>neg_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["REGIONAL_IPADAPTER<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional IPAdapter By Color Mask (Inspire) · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,17 +169,7 @@ flowchart LR
 
 工作流标识 `RegionalIPAdapterEncodedColorMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional IPAdapter Encoded By Color Mask (Inspire)"]
-    A["color_mask · IMAGE<br/>mask_color · STRING<br/>embeds · EMBEDS<br/>weight · FLOAT<br/>另有 4 项"] -->|必填| N
-    B["neg_embeds · EMBEDS"] -->|可选| N
-    N -->|输出| Z["REGIONAL_IPADAPTER<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional IPAdapter Encoded By Color Mask (Inspire) · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -271,17 +191,7 @@ flowchart LR
 
 工作流标识 `RegionalIPAdapterEncodedMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional IPAdapter Encoded Mask (Inspire)"]
-    A["mask · MASK<br/>embeds · EMBEDS<br/>weight · FLOAT<br/>weight_type · COMBO<br/>另有 3 项"] -->|必填| N
-    B["neg_embeds · EMBEDS"] -->|可选| N
-    N -->|输出| Z["REGIONAL_IPADAPTER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional IPAdapter Encoded Mask (Inspire) · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

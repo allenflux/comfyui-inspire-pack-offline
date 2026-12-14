@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-07.md)　·　[下一页](ports-09.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `ChangeImageBatchSize //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Change Image Batch Size (Inspire)"]
-    A["image · IMAGE<br/>batch_size · INT<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Change Image Batch Size (Inspire) · 接线图](art/node-071.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `ChangeLatentBatchSize //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Change Latent Batch Size (Inspire)"]
-    A["latent · LATENT<br/>batch_size · INT<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Change Latent Batch Size (Inspire) · 接线图](art/node-072.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -67,15 +51,7 @@ flowchart LR
 
 工作流标识 `CLIPTextEncodeWithWeight //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["CLIPTextEncodeWithWeight (Inspire)"]
-    A["text · STRING<br/>clip · CLIP<br/>strength · FLOAT<br/>add_weight · FLOAT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CLIPTextEncodeWithWeight (Inspire) · 接线图](art/node-073.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `ColorMapToMasks //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Color Map To Masks (Inspire)"]
-    A["color_map · IMAGE<br/>min_pixels · INT<br/>max_count · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Map To Masks (Inspire) · 接线图](art/node-074.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -114,15 +82,7 @@ flowchart LR
 
 工作流标识 `FromIPAdapterPipe //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["FromIPAdapterPipe (Inspire)"]
-    A["ipadapter_pipe · IPADAPTER_PIPE"] -->|必填| N
-    N -->|输出| Z["ipadapter · IPADAPTER<br/>model · MODEL<br/>clip_vision · CLIP_VISION<br/>insight_face · INSIGHTFACE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FromIPAdapterPipe (Inspire) · 接线图](art/node-075.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -138,15 +98,7 @@ flowchart LR
 
 工作流标识 `ImageBatchSplitter //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Image Batch Splitter (Inspire)"]
-    A["images · IMAGE<br/>split_count · INT"] -->|必填| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Batch Splitter (Inspire) · 接线图](art/node-076.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -160,15 +112,7 @@ flowchart LR
 
 工作流标识 `LatentBatchSplitter //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Latent Batch Splitter (Inspire)"]
-    A["latent · LATENT<br/>split_count · INT"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Latent Batch Splitter (Inspire) · 接线图](art/node-077.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +126,7 @@ flowchart LR
 
 工作流标识 `ListCounter //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["List Counter (Inspire)"]
-    A["signal · *<br/>base_value · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![List Counter (Inspire) · 接线图](art/node-078.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -204,15 +140,7 @@ flowchart LR
 
 工作流标识 `RandomGeneratorForList //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Random Generator for List (Inspire)"]
-    A["signal · *<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["signal · *<br/>random_value · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Random Generator for List (Inspire) · 接线图](art/node-079.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,15 +155,7 @@ flowchart LR
 
 工作流标识 `RemoveControlNet //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Remove ControlNet (Inspire)"]
-    A["conditioning · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove ControlNet (Inspire) · 接线图](art/node-080.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-08.md)　·　[下一页](ports-10.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `RemoveControlNetFromRegionalPrompts //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Remove ControlNet  RegionalPrompts  (Inspire)"]
-    A["regional_prompts · REGIONAL_PROMPTS"] -->|必填| N
-    N -->|输出| Z["REGIONAL_PROMPTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove ControlNet (RegionalPrompts) (Inspire) · 接线图](art/node-081.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `RGB_HexToHSV //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["RGB Hex To HSV (Inspire)"]
-    A["rgb_hex · STRING"] -->|必填| N
-    N -->|输出| Z["hue · FLOAT<br/>saturation · FLOAT<br/>value · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RGB Hex To HSV (Inspire) · 接线图](art/node-082.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `SelectNthMask //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["Select Nth Mask (Inspire)"]
-    A["masks · MASK<br/>idx · INT"] -->|必填| N
-    N -->|输出| Z["MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Select Nth Mask (Inspire) · 接线图](art/node-083.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -87,17 +63,7 @@ flowchart LR
 
 工作流标识 `ToIPAdapterPipe //Inspire`　·　菜单 `InspirePack/Util`
 
-```mermaid
-flowchart LR
-    N["ToIPAdapterPipe (Inspire)"]
-    A["ipadapter · IPADAPTER<br/>model · MODEL"] -->|必填| N
-    B["clip_vision · CLIP_VISION<br/>insightface · INSIGHTFACE"] -->|可选| N
-    N -->|输出| Z["IPADAPTER_PIPE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![ToIPAdapterPipe (Inspire) · 接线图](art/node-084.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -113,17 +79,7 @@ flowchart LR
 
 工作流标识 `ConcatConditioningsWithMultiplier //Inspire`　·　菜单 `InspirePack/__for_testing`
 
-```mermaid
-flowchart LR
-    N["Concat Conditionings with Multiplier (Inspire)"]
-    A["conditioning1 · CONDITIONING"] -->|必填| N
-    B["multiplier1 · FLOAT"] -->|可选| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Concat Conditionings with Multiplier (Inspire) · 接线图](art/node-085.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -137,15 +93,7 @@ flowchart LR
 
 工作流标识 `HyperTile //Inspire`　·　菜单 `InspirePack/__for_testing`
 
-```mermaid
-flowchart LR
-    N["HyperTile (Inspire)"]
-    A["model · MODEL<br/>tile_size · INT<br/>swap_size · INT<br/>max_depth · INT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![HyperTile (Inspire) · 接线图](art/node-086.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -163,17 +111,7 @@ flowchart LR
 
 工作流标识 `KSampler //Inspire`　·　菜单 `InspirePack/a1111_compat`
 
-```mermaid
-flowchart LR
-    N["KSampler (inspire)"]
-    A["model · MODEL<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 10 项"] -->|必填| N
-    B["variation_method · COMBO<br/>scheduler_func_opt · SCHEDULER_FUNC<br/>internal_seed · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler (inspire) · 接线图](art/node-087.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -202,17 +140,7 @@ flowchart LR
 
 工作流标识 `KSamplerPipe //Inspire`　·　菜单 `InspirePack/a1111_compat`
 
-```mermaid
-flowchart LR
-    N["KSampler  pipe  (inspire)"]
-    A["basic_pipe · BASIC_PIPE<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 8 项"] -->|必填| N
-    B["scheduler_func_opt · SCHEDULER_FUNC<br/>internal_seed · INT"] -->|可选| N
-    N -->|输出| Z["LATENT<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler (pipe) (inspire) · 接线图](art/node-088.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -239,17 +167,7 @@ flowchart LR
 
 工作流标识 `KSamplerAdvanced //Inspire`　·　菜单 `InspirePack/a1111_compat`
 
-```mermaid
-flowchart LR
-    N["KSamplerAdvanced (inspire)"]
-    A["model · MODEL<br/>add_noise · BOOLEAN<br/>noise_seed · INT<br/>steps · INT<br/>另有 13 项"] -->|必填| N
-    B["variation_method · COMBO<br/>noise_opt · NOISE_IMAGE<br/>scheduler_func_opt · SCHEDULER_FUNC<br/>internal_seed · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSamplerAdvanced (inspire) · 接线图](art/node-089.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -282,17 +200,7 @@ flowchart LR
 
 工作流标识 `KSamplerAdvancedPipe //Inspire`　·　菜单 `InspirePack/a1111_compat`
 
-```mermaid
-flowchart LR
-    N["KSamplerAdvanced  pipe  (inspire)"]
-    A["basic_pipe · BASIC_PIPE<br/>add_noise · BOOLEAN<br/>noise_seed · INT<br/>steps · INT<br/>另有 11 项"] -->|必填| N
-    B["noise_opt · NOISE_IMAGE<br/>scheduler_func_opt · SCHEDULER_FUNC<br/>internal_seed · INT"] -->|可选| N
-    N -->|输出| Z["LATENT<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSamplerAdvanced (pipe) (inspire) · 接线图](art/node-090.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

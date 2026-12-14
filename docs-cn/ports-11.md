@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-10.md)
 
@@ -12,15 +12,7 @@
 
 工作流标识 `ScheduledPerpNegCFGGuider //Inspire`　·　菜单 `sampling/custom_sampling/guiders`
 
-```mermaid
-flowchart LR
-    N["Scheduled PerpNeg CFGGuider (Inspire)"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>empty_conditioning · CONDITIONING<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["GUIDER<br/>SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scheduled PerpNeg CFGGuider (Inspire) · 接线图](art/node-101.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

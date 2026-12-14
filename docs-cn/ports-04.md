@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-03.md)　·　[下一页](ports-05.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `GlobalSeed //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Global Seed (Inspire)"]
-    A["value · INT<br/>mode · BOOLEAN<br/>action · COMBO<br/>last_seed · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Global Seed (Inspire) · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,17 +38,7 @@ flowchart LR
 
 工作流标识 `LoadPromptsFromDir //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Load Prompts From Dir (Inspire)"]
-    A["prompt_dir · COMBO"] -->|必填| N
-    B["reload · BOOLEAN<br/>load_cap · INT<br/>start_index · INT"] -->|可选| N
-    N -->|输出| Z["zipped_prompt · ZIPPED_PROMPT<br/>count · INT<br/>remaining_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Prompts From Dir (Inspire) · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,17 +56,7 @@ flowchart LR
 
 工作流标识 `LoadPromptsFromFile //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Load Prompts From File (Inspire)"]
-    A["prompt_file · COMBO"] -->|必填| N
-    B["text_data_opt · STRING<br/>reload · BOOLEAN<br/>load_cap · INT<br/>start_index · INT"] -->|可选| N
-    N -->|输出| Z["zipped_prompt · ZIPPED_PROMPT<br/>count · INT<br/>remaining_count · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Prompts From File (Inspire) · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -103,17 +75,7 @@ flowchart LR
 
 工作流标识 `LoadSinglePromptFromFile //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Load Single Prompt From File (Inspire)"]
-    A["prompt_file · COMBO<br/>index · INT"] -->|必填| N
-    B["text_data_opt · STRING"] -->|可选| N
-    N -->|输出| Z["ZIPPED_PROMPT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Single Prompt From File (Inspire) · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -128,17 +90,7 @@ flowchart LR
 
 工作流标识 `MakeBasicPipe //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Make Basic Pipe (Inspire)"]
-    A["ckpt_name · COMBO<br/>ckpt_key_opt · STRING<br/>positive_wildcard_text · STRING<br/>negative_wildcard_text · STRING<br/>另有 10 项"] -->|必填| N
-    B["vae_opt · VAE"] -->|可选| N
-    N -->|输出| Z["basic_pipe · BASIC_PIPE<br/>cache_key · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Make Basic Pipe (Inspire) · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -166,15 +118,7 @@ flowchart LR
 
 工作流标识 `PromptBuilder //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Prompt Builder (Inspire)"]
-    A["category · COMBO<br/>preset · COMBO<br/>text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Builder (Inspire) · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -189,15 +133,7 @@ flowchart LR
 
 工作流标识 `PromptExtractor //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Prompt Extractor (Inspire)"]
-    A["image · COMBO<br/>positive_id · STRING<br/>negative_id · STRING<br/>info · STRING"] -->|必填| N
-    N -->|输出| Z["positive · STRING<br/>negative · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Extractor (Inspire) · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -216,17 +152,7 @@ flowchart LR
 
 工作流标识 `SeedExplorer //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Seed Explorer (Inspire)"]
-    A["latent · LATENT<br/>seed_prompt · STRING<br/>enable_additional · BOOLEAN<br/>additional_seed · INT<br/>另有 3 项"] -->|必填| N
-    B["variation_method · COMBO<br/>model · MODEL"] -->|可选| N
-    N -->|输出| Z["NOISE_IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Seed Explorer (Inspire) · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -247,15 +173,7 @@ flowchart LR
 
 工作流标识 `SeedLogger //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Seed Logger (Inspire)"]
-    A["seed · INT<br/>seeds · STRING<br/>limit · INT"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Seed Logger (Inspire) · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -271,15 +189,7 @@ flowchart LR
 
 工作流标识 `UnzipPrompt //Inspire`　·　菜单 `InspirePack/Prompt`
 
-```mermaid
-flowchart LR
-    N["Unzip Prompt (Inspire)"]
-    A["zipped_prompt · ZIPPED_PROMPT"] -->|必填| N
-    N -->|输出| Z["positive · STRING<br/>negative · STRING<br/>name · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Unzip Prompt (Inspire) · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

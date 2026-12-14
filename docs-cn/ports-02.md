@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `LoadDiffusionModelShared //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Shared Diffusion Model Loader (Inspire)"]
-    A["model_name · COMBO<br/>weight_dtype · COMBO<br/>key_opt · STRING<br/>mode · COMBO"] -->|必填| N
-    N -->|输出| Z["model · MODEL<br/>cache key · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Shared Diffusion Model Loader (Inspire) · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,17 +38,7 @@ flowchart LR
 
 工作流标识 `LoadTextEncoderShared //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Shared Text Encoder Loader (Inspire)"]
-    A["model_name1 · COMBO<br/>model_name2 · COMBO<br/>model_name3 · COMBO<br/>type · COMBO<br/>另有 2 项"] -->|必填| N
-    B["device · COMBO"] -->|可选| N
-    N -->|输出| Z["clip · CLIP<br/>cache key · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Shared Text Encoder Loader (Inspire) · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -76,15 +58,7 @@ flowchart LR
 
 工作流标识 `ShowCachedInfo //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Show Cached Info (Inspire)"]
-    A["cache_info · STRING<br/>key · STRING"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Show Cached Info (Inspire) · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,15 +73,7 @@ flowchart LR
 
 工作流标识 `StableCascade_CheckpointLoader //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Stable Cascade Checkpoint Loader (Inspire)"]
-    A["stage_b · COMBO<br/>key_opt_b · STRING<br/>stage_c · COMBO<br/>key_opt_c · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["b_model · MODEL<br/>b_vae · VAE<br/>c_model · MODEL<br/>c_vae · VAE<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Stable Cascade Checkpoint Loader (Inspire) · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -131,15 +97,7 @@ flowchart LR
 
 工作流标识 `MediaPipeFaceMeshDetectorProvider //Inspire`　·　菜单 `InspirePack/Detector`
 
-```mermaid
-flowchart LR
-    N["MediaPipeFaceMesh Detector Provider"]
-    A["max_faces · INT<br/>face · BOOLEAN<br/>mouth · BOOLEAN<br/>left_eyebrow · BOOLEAN<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["BBOX_DETECTOR<br/>SEGM_DETECTOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MediaPipeFaceMesh Detector Provider · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -161,15 +119,7 @@ flowchart LR
 
 工作流标识 `DropItems //Inspire`　·　菜单 `InspirePack/List`
 
-```mermaid
-flowchart LR
-    N["Drop Items (Inspire)"]
-    A["item_list · ITEM_LIST"] -->|必填| N
-    N -->|输出| Z["ITEM_LIST · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Drop Items (Inspire) · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +132,7 @@ flowchart LR
 
 工作流标识 `FloatRange //Inspire`　·　菜单 `InspirePack/List`
 
-```mermaid
-flowchart LR
-    N["Float Range (Inspire)"]
-    A["start · FLOAT<br/>stop · FLOAT<br/>step · FLOAT<br/>limit · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float Range (Inspire) · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -207,15 +149,7 @@ flowchart LR
 
 工作流标识 `ForeachListEnd //Inspire`　·　菜单 `InspirePack/List`
 
-```mermaid
-flowchart LR
-    N["Foreach List  (Inspire)"]
-    A["flow_control · FOREACH_LIST_CONTROL<br/>remained_list · ITEM_LIST<br/>intermediate_output · *"] -->|必填| N
-    N -->|输出| Z["result · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Foreach List◀ (Inspire) · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -230,15 +164,7 @@ flowchart LR
 
 工作流标识 `WorklistToItemList //Inspire`　·　菜单 `InspirePack/List`
 
-```mermaid
-flowchart LR
-    N["Worklist To Item List (Inspire)"]
-    A["item · *"] -->|必填| N
-    N -->|输出| Z["item_list · ITEM_LIST"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Worklist To Item List (Inspire) · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,17 +177,7 @@ flowchart LR
 
 工作流标识 `ForeachListBegin //Inspire`　·　菜单 `InspirePack/List`
 
-```mermaid
-flowchart LR
-    N["Foreach List (Inspire)"]
-    A["item_list · ITEM_LIST"] -->|必填| N
-    B["initial_input · *"] -->|可选| N
-    N -->|输出| Z["flow_control · FOREACH_LIST_CONTROL<br/>remained_list · ITEM_LIST<br/>item · *<br/>intermediate_output · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![▶Foreach List (Inspire) · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

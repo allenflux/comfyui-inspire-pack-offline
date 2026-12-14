@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-05.md)　·　[下一页](ports-07.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `RegionalIPAdapterMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional IPAdapter Mask (Inspire)"]
-    A["mask · MASK<br/>image · IMAGE<br/>weight · FLOAT<br/>noise · FLOAT<br/>另有 4 项"] -->|必填| N
-    B["faceid_v2 · BOOLEAN<br/>weight_v2 · FLOAT<br/>combine_embeds · COMBO<br/>neg_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["REGIONAL_IPADAPTER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional IPAdapter Mask (Inspire) · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -55,17 +45,7 @@ flowchart LR
 
 工作流标识 `RegionalPromptColorMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional Prompt By Color Mask (Inspire)"]
-    A["basic_pipe · BASIC_PIPE<br/>color_mask · IMAGE<br/>mask_color · STRING<br/>cfg · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["variation_seed · INT<br/>variation_strength · FLOAT<br/>variation_method · COMBO<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["REGIONAL_PROMPTS<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional Prompt By Color Mask (Inspire) · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,17 +71,7 @@ flowchart LR
 
 工作流标识 `RegionalPromptSimple //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional Prompt Simple (Inspire)"]
-    A["basic_pipe · BASIC_PIPE<br/>mask · MASK<br/>cfg · FLOAT<br/>sampler_name · COMBO<br/>另有 4 项"] -->|必填| N
-    B["variation_seed · INT<br/>variation_strength · FLOAT<br/>variation_method · COMBO<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["REGIONAL_PROMPTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional Prompt Simple (Inspire) · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,17 +95,7 @@ flowchart LR
 
 工作流标识 `RegionalSeedExplorerColorMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional Seed Explorer By Color Mask (Inspire)"]
-    A["color_mask · IMAGE<br/>mask_color · STRING<br/>noise · NOISE_IMAGE<br/>seed_prompt · STRING<br/>另有 4 项"] -->|必填| N
-    B["variation_method · COMBO"] -->|可选| N
-    N -->|输出| Z["NOISE_IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional Seed Explorer By Color Mask (Inspire) · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,17 +117,7 @@ flowchart LR
 
 工作流标识 `RegionalSeedExplorerMask //Inspire`　·　菜单 `InspirePack/Regional`
 
-```mermaid
-flowchart LR
-    N["Regional Seed Explorer By Mask (Inspire)"]
-    A["mask · MASK<br/>noise · NOISE_IMAGE<br/>seed_prompt · STRING<br/>enable_additional · BOOLEAN<br/>另有 3 项"] -->|必填| N
-    B["variation_method · COMBO"] -->|可选| N
-    N -->|输出| Z["NOISE_IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Regional Seed Explorer By Mask (Inspire) · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -187,13 +137,7 @@ flowchart LR
 
 工作流标识 `AnimeLineArt_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["AnimeLineArt Preprocessor Provider (SEGS)"]
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![AnimeLineArt Preprocessor Provider (SEGS) · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +149,7 @@ flowchart LR
 
 工作流标识 `Canny_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["Canny Preprocessor Provider (SEGS)"]
-    A["low_threshold · FLOAT<br/>high_threshold · FLOAT"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Canny Preprocessor Provider (SEGS) · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -227,13 +163,7 @@ flowchart LR
 
 工作流标识 `Color_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["Color Preprocessor Provider (SEGS)"]
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Color Preprocessor Provider (SEGS) · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -245,15 +175,7 @@ flowchart LR
 
 工作流标识 `DWPreprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["DWPreprocessor Provider (SEGS)"]
-    A["detect_hand · BOOLEAN<br/>detect_body · BOOLEAN<br/>detect_face · BOOLEAN<br/>resolution_upscale_by · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DWPreprocessor Provider (SEGS) · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -271,15 +193,7 @@ flowchart LR
 
 工作流标识 `FakeScribblePreprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["Fake Scribble Preprocessor Provider (SEGS)"]
-    A["safe · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Fake Scribble Preprocessor Provider (SEGS) · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

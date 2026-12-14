@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-09.md)　·　[下一页](ports-11.md)
 
@@ -21,17 +21,7 @@
 
 工作流标识 `RandomNoise //Inspire`　·　菜单 `InspirePack/a1111_compat`
 
-```mermaid
-flowchart LR
-    N["RandomNoise (inspire)"]
-    A["noise_seed · INT<br/>noise_mode · COMBO<br/>batch_seed_mode · COMBO<br/>variation_seed · INT<br/>另有 1 项"] -->|必填| N
-    B["variation_method · COMBO<br/>internal_seed · INT"] -->|可选| N
-    N -->|输出| Z["NOISE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![RandomNoise (inspire) · 接线图](art/node-091.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,17 +40,7 @@ flowchart LR
 
 工作流标识 `KSamplerAdvancedProgress //Inspire`　·　菜单 `InspirePack/analysis`
 
-```mermaid
-flowchart LR
-    N["KSampler Advanced Progress (Inspire)"]
-    A["model · MODEL<br/>add_noise · BOOLEAN<br/>noise_seed · INT<br/>steps · INT<br/>另有 13 项"] -->|必填| N
-    B["prev_progress_latent_opt · LATENT<br/>scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["latent · LATENT<br/>progress_latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler Advanced Progress (Inspire) · 接线图](art/node-092.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -92,17 +72,7 @@ flowchart LR
 
 工作流标识 `KSamplerProgress //Inspire`　·　菜单 `InspirePack/analysis`
 
-```mermaid
-flowchart LR
-    N["KSampler Progress (Inspire)"]
-    A["model · MODEL<br/>seed · INT<br/>steps · INT<br/>cfg · FLOAT<br/>另有 10 项"] -->|必填| N
-    B["scheduler_func_opt · SCHEDULER_FUNC"] -->|可选| N
-    N -->|输出| Z["latent · LATENT<br/>progress_latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![KSampler Progress (Inspire) · 接线图](art/node-093.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,15 +100,7 @@ flowchart LR
 
 工作流标识 `ConditioningStretch //Inspire`　·　菜单 `InspirePack/conditioning`
 
-```mermaid
-flowchart LR
-    N["Conditioning Stretch (Inspire)"]
-    A["conditioning · CONDITIONING<br/>resolutionX · INT<br/>resolutionY · INT<br/>newWidth · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditioning Stretch (Inspire) · 接线图](art/node-094.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -155,15 +117,7 @@ flowchart LR
 
 工作流标识 `ConditioningUpscale //Inspire`　·　菜单 `InspirePack/conditioning`
 
-```mermaid
-flowchart LR
-    N["Conditioning Upscale (Inspire)"]
-    A["conditioning · CONDITIONING<br/>scalar · INT"] -->|必填| N
-    N -->|输出| Z["CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditioning Upscale (Inspire) · 接线图](art/node-095.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -177,15 +131,7 @@ flowchart LR
 
 工作流标识 `LoadImage //Inspire`　·　菜单 `InspirePack/image`
 
-```mermaid
-flowchart LR
-    N["Load Image (Inspire)"]
-    A["image · COMBO<br/>image_data · STRING"] -->|必填| N
-    N -->|输出| Z["IMAGE<br/>MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image (Inspire) · 接线图](art/node-096.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -200,17 +146,7 @@ flowchart LR
 
 工作流标识 `IPAdapterModelHelper //Inspire`　·　菜单 `InspirePack/models`
 
-```mermaid
-flowchart LR
-    N["IPAdapter Model Helper (Inspire)"]
-    A["model · MODEL<br/>preset · COMBO<br/>lora_strength_model · FLOAT<br/>lora_strength_clip · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["clip · CLIP<br/>insightface_model_name · COMBO"] -->|可选| N
-    N -->|输出| Z["IPADAPTER_PIPE<br/>IPADAPTER<br/>CLIP_VISION<br/>INSIGHTFACE<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![IPAdapter Model Helper (Inspire) · 接线图](art/node-097.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -237,17 +173,7 @@ flowchart LR
 
 工作流标识 `LoadImagesFromDir //Inspire`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Load Image Batch From Dir (Inspire)"]
-    A["directory · STRING"] -->|必填| N
-    B["image_load_cap · INT<br/>start_index · INT<br/>load_always · BOOLEAN<br/>sort_method · COMBO"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image Batch From Dir (Inspire) · 接线图](art/node-098.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -266,17 +192,7 @@ flowchart LR
 
 工作流标识 `LoadImageListFromDir //Inspire`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Load Image List From Dir (Inspire)"]
-    A["directory · STRING"] -->|必填| N
-    B["image_load_cap · INT<br/>start_index · INT<br/>load_always · BOOLEAN<br/>sort_method · COMBO"] -->|可选| N
-    N -->|输出| Z["IMAGE<br/>MASK<br/>FILE PATH · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Image List From Dir (Inspire) · 接线图](art/node-099.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -295,15 +211,7 @@ flowchart LR
 
 工作流标识 `ScheduledCFGGuider //Inspire`　·　菜单 `sampling/custom_sampling/guiders`
 
-```mermaid
-flowchart LR
-    N["Scheduled CFGGuider (Inspire)"]
-    A["model · MODEL<br/>positive · CONDITIONING<br/>negative · CONDITIONING<br/>sigmas · SIGMAS<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["GUIDER<br/>SIGMAS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Scheduled CFGGuider (Inspire) · 接线图](art/node-100.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

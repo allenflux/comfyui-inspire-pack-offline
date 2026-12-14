@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `CacheBackendData //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Cache Backend Data (Inspire)"]
-    A["key · STRING<br/>tag · STRING<br/>data · *"] -->|必填| N
-    N -->|输出| Z["data opt · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cache Backend Data (Inspire) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -46,15 +38,7 @@ flowchart LR
 
 工作流标识 `CacheBackendDataNumberKey //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Cache Backend Data  NumberKey  (Inspire)"]
-    A["key · INT<br/>tag · STRING<br/>data · *"] -->|必填| N
-    N -->|输出| Z["data opt · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cache Backend Data (NumberKey) (Inspire) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -71,15 +55,7 @@ flowchart LR
 
 工作流标识 `CacheBackendDataList //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Cache Backend Data List (Inspire)"]
-    A["key · STRING<br/>tag · STRING<br/>data · *"] -->|必填| N
-    N -->|输出| Z["data opt · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cache Backend Data List (Inspire) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -96,15 +72,7 @@ flowchart LR
 
 工作流标识 `CacheBackendDataNumberKeyList //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Cache Backend Data List  NumberKey  (Inspire)"]
-    A["key · INT<br/>tag · STRING<br/>data · *"] -->|必填| N
-    N -->|输出| Z["data opt · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cache Backend Data List (NumberKey) (Inspire) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -121,15 +89,7 @@ flowchart LR
 
 工作流标识 `IsCached //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Is Cached (Inspire)"]
-    A["key · STRING"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Is Cached (Inspire) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -142,17 +102,7 @@ flowchart LR
 
 工作流标识 `RemoveBackendData //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Remove Backend Data (Inspire)"]
-    A["key · STRING"] -->|必填| N
-    B["signal_opt · *"] -->|可选| N
-    N -->|输出| Z["signal · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove Backend Data (Inspire) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,17 +118,7 @@ flowchart LR
 
 工作流标识 `RemoveBackendDataNumberKey //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Remove Backend Data  NumberKey  (Inspire)"]
-    A["key · INT"] -->|必填| N
-    B["signal_opt · *"] -->|可选| N
-    N -->|输出| Z["signal · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Remove Backend Data (NumberKey) (Inspire) · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -194,15 +134,7 @@ flowchart LR
 
 工作流标识 `RetrieveBackendData //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Retrieve Backend Data (Inspire)"]
-    A["key · STRING"] -->|必填| N
-    N -->|输出| Z["data · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Retrieve Backend Data (Inspire) · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -215,15 +147,7 @@ flowchart LR
 
 工作流标识 `RetrieveBackendDataNumberKey //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Retrieve Backend Data  NumberKey  (Inspire)"]
-    A["key · INT"] -->|必填| N
-    N -->|输出| Z["data · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Retrieve Backend Data (NumberKey) (Inspire) · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -236,17 +160,7 @@ flowchart LR
 
 工作流标识 `CheckpointLoaderSimpleShared //Inspire`　·　菜单 `InspirePack/Backend`
 
-```mermaid
-flowchart LR
-    N["Shared Checkpoint Loader (Inspire)"]
-    A["ckpt_name · COMBO<br/>key_opt · STRING"] -->|必填| N
-    B["mode · COMBO"] -->|可选| N
-    N -->|输出| Z["model · MODEL<br/>clip · CLIP<br/>vae · VAE<br/>cache key · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Shared Checkpoint Loader (Inspire) · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

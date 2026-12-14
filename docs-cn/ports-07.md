@@ -1,4 +1,4 @@
-# ComfyUI-Inspire-Pack · 接线图册
+# Inspire Pack · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-06.md)　·　[下一页](ports-08.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `HEDPreprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["HED Preprocessor Provider (SEGS)"]
-    A["safe · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![HED Preprocessor Provider (SEGS) · 接线图](art/node-061.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `InpaintPreprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["Inpaint Preprocessor Provider (SEGS)"]
-    B["black_pixel_for_xinsir_cn · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Inpaint Preprocessor Provider (SEGS) · 接线图](art/node-062.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -63,17 +47,7 @@ flowchart LR
 
 工作流标识 `LeRes_DepthMap_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["LeReS Depth Map Preprocessor Provider (SEGS)"]
-    A["rm_nearest · FLOAT<br/>rm_background · FLOAT"] -->|必填| N
-    B["boost · BOOLEAN"] -->|可选| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LeReS Depth Map Preprocessor Provider (SEGS) · 接线图](art/node-063.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +62,7 @@ flowchart LR
 
 工作流标识 `LineArt_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["LineArt Preprocessor Provider (SEGS)"]
-    A["coarse · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LineArt Preprocessor Provider (SEGS) · 接线图](art/node-064.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,13 +75,7 @@ flowchart LR
 
 工作流标识 `Manga2Anime_LineArt_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["Manga2Anime LineArt Preprocessor Provider (SEGS)"]
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Manga2Anime LineArt Preprocessor Provider (SEGS) · 接线图](art/node-065.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -127,15 +87,7 @@ flowchart LR
 
 工作流标识 `MediaPipe_FaceMesh_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["MediaPipe FaceMesh Preprocessor Provider (SEGS)"]
-    A["max_faces · INT<br/>min_confidence · FLOAT<br/>resolution_upscale_by · FLOAT"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MediaPipe FaceMesh Preprocessor Provider (SEGS) · 接线图](art/node-066.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -150,13 +102,7 @@ flowchart LR
 
 工作流标识 `MeshGraphormerDepthMapPreprocessorProvider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["MeshGraphormer Depth Map Preprocessor Provider (SEGS)"]
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MeshGraphormer Depth Map Preprocessor Provider (SEGS) · 接线图](art/node-067.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +114,7 @@ flowchart LR
 
 工作流标识 `MiDaS_DepthMap_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["MiDaS Depth Map Preprocessor Provider (SEGS)"]
-    A["a · FLOAT<br/>bg_threshold · FLOAT"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiDaS Depth Map Preprocessor Provider (SEGS) · 接线图](art/node-068.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -190,15 +128,7 @@ flowchart LR
 
 工作流标识 `OpenPose_Preprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["OpenPose Preprocessor Provider (SEGS)"]
-    A["detect_hand · BOOLEAN<br/>detect_body · BOOLEAN<br/>detect_face · BOOLEAN<br/>resolution_upscale_by · FLOAT"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![OpenPose Preprocessor Provider (SEGS) · 接线图](art/node-069.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -214,15 +144,7 @@ flowchart LR
 
 工作流标识 `TilePreprocessor_Provider_for_SEGS //Inspire`　·　菜单 `InspirePack/SEGS/ControlNet`
 
-```mermaid
-flowchart LR
-    N["Tile Preprocessor Provider (SEGS)"]
-    A["pyrUp_iters · INT"] -->|必填| N
-    N -->|输出| Z["SEGS_PREPROCESSOR"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Tile Preprocessor Provider (SEGS) · 接线图](art/node-070.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
